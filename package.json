@@ -1,0 +1,11 @@
+{
+  "name": "mofagj-blog",
+  "private": true,
+  "description": "魔法工具 Magic Tools 静态站点生成器",
+  "scripts": {
+    "build": "node build.js",
+    "check": "node scripts/check.js",
+    "serve": "node scripts/serve.js",
+    "indexnow": "node scripts/indexnow.js"
+  }
+}
