@@ -52,5 +52,5 @@
 | [节点实测中心](https://mofagj.blog/speedtest/) | [2026 节点测速档案](https://mofagj.blog/articles/speedtest-archive-2026/)、[节点延迟怎么看](https://mofagj.blog/articles/how-to-read-node-latency/) |
 | [按需求找机场](https://mofagj.blog/brands/) | [便宜机场](https://mofagj.blog/brands/cheap/)、[大流量机场](https://mofagj.blog/brands/large-traffic/)、[不限时流量包](https://mofagj.blog/brands/unlimited-traffic/)、[年付小包](https://mofagj.blog/brands/yearly/)、[IEPL 专线](https://mofagj.blog/brands/iepl/)、[IPLC 专线](https://mofagj.blog/brands/iplc/) |
 
-作者 / 编辑：[孟子南](https://mofagj.blog/author/mengzinan/) · 网络连接技术研究爱好者。请遵守所在地法律法规，仅将网络工具用于合法用途。
+请遵守所在地法律法规，仅将网络工具用于合法用途。
 
